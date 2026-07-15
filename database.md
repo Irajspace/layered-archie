@@ -1227,3 +1227,4 @@ The Fix: In SQL databases, developers often create a composite unique index comb
 Cascading Soft Deletes: If you soft-delete a Store, what happens to all the Products belonging to that store? If you leave them active, they might still show up in global searches. Your repository or service layer must orchestrate a cascading update to soft-delete children records ## new-feature-2 when a parent is soft-deleted.
 
 ```
+
