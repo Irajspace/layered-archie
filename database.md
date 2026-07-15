@@ -1224,7 +1224,7 @@ The Unique Key Dilemma: Imagine your User table has a unique database constraint
 
 The Fix: In SQL databases, developers often create a composite unique index combining the email and the deleted_at column. Since deleted_at is unique (a specific timestamp), you can have multiple deleted bobs, but only one active bob.
 
-Cascading Soft Deletes: If you soft-delete a Store, what happens to all the Products belonging to that store? If you leave them active, they might still show up in global searches. Your repository or service layer must orchestrate a cascading update to soft-delete children records ## check in where ## when a parent is soft-deleted.
+Cascading Soft Deletes: If you soft-delete a Store, what happens to all the Products belonging to that store? If you leave them active, they might still show up in global searches. Your repository or service layer must orchestrate a cascading update to soft-delete children records ## new-feature-2 when a parent is soft-deleted.
 
 ```
 
